@@ -1,0 +1,30 @@
+Security
+* IAM security 
+* DB Credentials , Rotation
+
+Performance
+* EBS type, IOPs, Server type, Memory 
+* Read Replicas
+
+Availability
+* How many AZs - Primary which AZ , which AZ standby ? 3rd AZ
+* DNS
+* Pipelines connectivity through DNS , App connectivity using DNS
+
+Reliability
+* Hygiene factors - Connections , Size , # of TCP/IP, Shared file space , PROCs
+
+Resiliency
+* Read Replicas?
+
+* Cost Control
+* Backup/snapshot/Transaction logs - cleanup
+* Multi schema in Non-Prod
+
+Disaster Recovery
+* Backup, Schedule, Synchronous/Asynch , Multi region or Multi AZ ?
+* Snapshots
+* RTO 
+* RPO
+
+
