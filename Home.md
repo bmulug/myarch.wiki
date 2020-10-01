@@ -3,6 +3,8 @@ Security
 * DB Credentials , Rotation
 * Private subnet
 * Security group , Access from who ?
+* Encryption at REST
+* Encryption transit (TLS)
 
 Performance
 * EBS type, IOPs, Server type, Memory 
@@ -32,3 +34,7 @@ Disaster Recovery
 Operational Excellence
 * Operability 
 * Measurability 
+
+Deployment
+* CI
+* CD
