@@ -1,6 +1,8 @@
 Security
 * IAM security 
 * DB Credentials , Rotation
+* Private subnet
+* Security group , Access from who ?
 
 Performance
 * EBS type, IOPs, Server type, Memory 
@@ -27,4 +29,6 @@ Disaster Recovery
 * RTO 
 * RPO
 
-
+Operational Excellence
+* Operability 
+* Measurability 
