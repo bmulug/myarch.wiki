@@ -1,3 +1,7 @@
+What is AWS responsibility vs us ?
+CPU/Network/Physical etc
+
+We need to take care of all these
 Security
 * IAM security 
 * DB Credentials , Rotation
