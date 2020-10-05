@@ -14,7 +14,7 @@ Performance
 * EBS type, IOPs, Server type, Memory 
 * Read Replicas
 
-Availability
+High Availability
 * How many AZs - Primary which AZ , which AZ standby ? 3rd AZ
 * DNS
 * Pipelines connectivity through DNS , App connectivity using DNS
